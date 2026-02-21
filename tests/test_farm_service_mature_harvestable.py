@@ -16,6 +16,14 @@ class _DummyConfigData:
     def get_plant_name(self, plant_id: int) -> str:
         return f"plant-{plant_id}"
 
+    def get_seed_id_by_plant(self, plant_id: int) -> int:
+        _ = plant_id
+        return 0
+
+    def get_seed_image(self, seed_id: int) -> str:
+        _ = seed_id
+        return ""
+
 
 class _DummyAnalytics:
     pass
