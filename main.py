@@ -23,7 +23,7 @@ from .services.state_store import QFarmStateStore
     "riddle",
     "AstrBot + NapCat 的 QQ 农场全量命令插件（纯 Python 实现）",
     "2.5.0",
-    "https://github.com/R1ddle1337/astrbot_plugin_qfarm",
+    "https://github.com/wugan666/astrbot_plugin_qfarm",
 )
 class QFarmPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig | None = None) -> None:

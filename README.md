@@ -3,7 +3,7 @@
 AstrBot + NapCat 的 QQ 农场全量命令插件（纯 Python 协议实现）。
 
 - 作者：`riddle`
-- 仓库：`https://github.com/R1ddle1337/astrbot_plugin_qfarm`
+- 仓库：`https://github.com/wugan666/astrbot_plugin_qfarm`
 
 ## 致敬
 
@@ -229,7 +229,7 @@ pip install -r requirements-dev.txt
 
 ```json
 {
-  "super_admin_ids": ["3615653397"]
+  "super_admin_ids": ["123456789"]
 }
 ```
 
